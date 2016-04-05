@@ -5,14 +5,17 @@ Simple scripts combined with small SQL stored procedures has been written to ach
 ##Features
 * Multi-user
 * Multi-session
+* Easy data export
 * Easy to customize
+* One button EndofDay totals
 * Advanced databased user right management
-* Advanced discount/price management with scenario management
+* Advanced discount/price management with scenarios
 * Secured "enough" for newbies
 
 ##Not planned features (unless you want to code it)
 * Items equivalence-replacement
 * Item group composition
+* Accounting
 
 ##Advancement
 Most important features are already implemented so that this program is already in production.
@@ -20,11 +23,10 @@ You should find a good reactivity/stability depending on branch/version.
 Take care to fully debug/test new version on a test database before using in production.
 
 ##Performance
-Heavy loads not yet tested.
-No problem with 5 clients on i7-4770K server
-I'm planning to move the server on a i5-6260U
+Heavy loads not yet tested, MySQL is responding well with 5 clients connected to a i7-4770K server, I'm planning to move it on a i5-6260U+nvmeSSD
+Note: 2 or 3 second client side lag with printing feature on i5-4250U clients.
 
-##Planned feature
+##Planned features
 * Stronger security with the use of macro protection but only available in OpenOffice, not in LibreOffice !??
 * Multilingual management
 * Statistics per item
