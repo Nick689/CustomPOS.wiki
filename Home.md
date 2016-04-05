@@ -1,5 +1,5 @@
 ##Description
-CustomPOS is an Point of Sale program using a LibreOffice spreadsheet for GUI linked to a MySQL database. No data is stored on client side, you only have to backup the server database.
+CustomPOS is a Point of Sale program using LibreOffice spreadsheets for GUI linked to MySQL database. No data is stored on client side, you only have to backup the server database.
 Simple scripts combined with small SQL stored procedures has been written to achieve a friendly and reactive user interface. Listener and Listbox are used to obtain a one page POS interface with the strict minimum number of user validation.
 
 ##Features
