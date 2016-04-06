@@ -10,5 +10,5 @@ Item list
 Invoice list
 ![Invoice list](https://github.com/Nick689/CustomPOS/blob/master/Preview/Liste%20factures.png)
 
-Invoice PDF export
+Invoice print-PDF
 ![PDF](https://github.com/Nick689/CustomPOS/blob/master/Preview/17618.png)
