@@ -10,5 +10,8 @@ Item list
 Invoice list
 ![Invoice list](https://github.com/Nick689/CustomPOS/blob/master/Preview/Liste%20factures.png)
 
-Invoice print-PDF
+Invoice PRINT/PDF
 ![PDF](https://github.com/Nick689/CustomPOS/blob/master/Preview/17618.png)
+
+Customer balance
+![balance](https://github.com/Nick689/CustomPOS/blob/master/Preview/Balance.png)
