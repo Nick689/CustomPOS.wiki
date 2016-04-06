@@ -1,6 +1,10 @@
 ##Description
-CustomPOS is a Point of Sale program using LibreOffice spreadsheets for GUI linked to MySQL database. No data is stored on client side, you only have to backup the server database.
-Simple scripts combined with small SQL stored procedures has been written to achieve a friendly and reactive user interface. Listener and Listbox are used to obtain a one page POS interface with the strict minimum number of user validation.
+CustomPOS is a retail Point of Sale system.
+It is not really a program as it is only made of scripts.
+LibreOffice spreadsheet is used for GUI and MySQL for database.
+No data is stored on client side, you only have to backup the server database.
+A simple and efficient user interface is achieved by the use of listeners and listbox.
+
 
 ##Features
 * Multi-user
@@ -8,23 +12,29 @@ Simple scripts combined with small SQL stored procedures has been written to ach
 * Easy data export
 * Easy to customize
 * One button EndofDay totals
-* Advanced databased user right management
-* Advanced discount/price management with scenarios
+* Advanced user right management
+* Advanced pricing management with scenarios
 * Secured "enough" for newbies
+
 
 ##Not planned features (unless you want to code it)
 * Items equivalence-replacement
 * Item group composition
 * Accounting
 
+
 ##Advancement
-Most important features are already implemented so that this program is already in production.
-You should find a good reactivity/stability depending on branch/version.
+Only french version is curently available.
+Most important features are already implemented, this program is already used in production.
+You should find a good reactivity/stability.
 Take care to fully debug/test new version on a test database before using in production.
 
 ##Performance
-Heavy loads not yet tested, MySQL is responding well with 5 clients connected to a i7-4770K server, I'm planning to move it on a i5-6260U+nvmeSSD
-Note: 2 or 3 second client side lag with printing feature on i5-4250U clients.
+Heavy loads are not yet tested.
+On i7-4770K server, MySQL is responding well with 5 users connected.
+I'm planning to move it on a i5-6260U + nvmeSSD
+There is 1 or 2 seconds lag in client printing functions.
+
 
 ##Planned features
 * Stronger security with the use of macro protection but only available in OpenOffice, not in LibreOffice !??
@@ -34,6 +44,7 @@ Note: 2 or 3 second client side lag with printing feature on i5-4250U clients.
 * Statistics per period
 * Statistics per branch
 * Address book
+
 
 ##License
 CustomPOS is pubished under GNU GPLv2
