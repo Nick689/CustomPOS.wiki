@@ -1,5 +1,5 @@
 
-Is there a volunteer for an English translation ?
+Is there any volunteer for an English translation ?
 
 
 
