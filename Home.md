@@ -4,4 +4,4 @@ Is there any volunteer for an English translation ?
 
 
 
-In progress feature: next, previous invoice view.
+In progress feature: Button for next and previous invoice view
