@@ -1,7 +1,4 @@
 
-Is there any volunteer for an English translation ?
+Nick689: Is there any volunteer for the English translation ?
 
-
-
-
-In progress feature: Button for next and previous invoice view
+Nick689: In progress feature: Button for next and previous invoice view
