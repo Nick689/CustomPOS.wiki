@@ -1,3 +1,3 @@
-#CustomPOS 0.6
+##CustomPOS 0.6
 - Approximation error fixed in Facturation module
 - Category list has now 99 enumerations to fit the numerical index
