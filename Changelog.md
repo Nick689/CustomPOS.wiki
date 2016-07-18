@@ -3,4 +3,4 @@
 - Category enum has now 99 elements in correlation with numerical index
 - Activated TVA#3 handling
 - Remodeled stock input page
-- Remodeled Customer balance
+- Remodeled customer balance
