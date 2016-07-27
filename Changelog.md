@@ -1,5 +1,5 @@
 ##CustomPOS 0.7
-- Fixed item list sorting in stock inout module
+- Fixed item list sorting in stock input module
 
 ##CustomPOS 0.6
 - Approximation error fixed in Facturation module
