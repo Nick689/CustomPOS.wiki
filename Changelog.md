@@ -4,4 +4,4 @@
 - Activated TVA#3 handling
 - Remodeled stock input page
 - Remodeled customer balance
-- Fixed item list sorting in stock input module
+- Item list in stock input module is now sorted
