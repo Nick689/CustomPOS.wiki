@@ -1,6 +1,11 @@
 Nick: Help will be welcome
 
-Nick: Work in progress: Button for next and previous invoice view, index rebuild
+
+
+Work in progress:
+- Button for next and previous invoice view, index rebuild
+
+
 
 Know bugs:
 - Spendings are managed correctly only for the first cashier in FDJ module
