@@ -5,7 +5,8 @@ Nick: Help will be welcome
 
 
 Work in progress:
-- Button for next and previous invoice view, index rebuild
+- Button for next and previous invoice view
+- Index rebuild
 
 
 ***
