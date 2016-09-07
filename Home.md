@@ -1,5 +1,5 @@
 ##Welcome !
-Nick: Any help is welcome
+Any help is welcome
 
 
 ##Work in progress:
@@ -7,5 +7,5 @@ Nick: Any help is welcome
 - Index rebuild
 
 
-##Know bugs:
+##Known bugs:
 - Spendings are managed correctly only for the first cashier in FDJ module
