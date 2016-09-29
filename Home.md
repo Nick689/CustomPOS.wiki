@@ -10,5 +10,4 @@ Any help is welcome
 ##Known bugs:
 - Spendings are managed correctly only for the first cashier in FDJ module
 
-##Give your suggestion by editing this section:
-...
+##you can give your suggestion by editing this section:
