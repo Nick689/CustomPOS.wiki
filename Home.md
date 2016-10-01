@@ -12,4 +12,4 @@ Any help is welcome
 
 ***
 
-##you can give your suggestion by editing this section:
+##Give your suggestion here by editing this section:
