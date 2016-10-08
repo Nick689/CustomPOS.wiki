@@ -12,6 +12,6 @@ Any help is welcome
 
 ***
 
-##You can leave a comment here by editing this section:
+##You can leave a comment by editing this section:
 
 .
