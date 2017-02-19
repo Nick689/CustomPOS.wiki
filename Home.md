@@ -8,7 +8,7 @@ Any help is welcome
 
 
 ##Known bugs:
-- Spendings are managed correctly only for the first cashier in FDJ module
+- Returned change value is limited by 32000 SMALLINT datatype. The database will be updated soon.
 
 ***
 
