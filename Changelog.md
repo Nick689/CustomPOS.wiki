@@ -1,6 +1,6 @@
 ## CustomPOS 0.6
 - Approximation error fixed in Facturation module
-- Category enum has now 99 elements in correlation with numerical index
+- There is now 99 category switchable with numerical value
 - Activated TVA#3 handling
 - Remodeled stock input page
 - Remodeled customer balance
