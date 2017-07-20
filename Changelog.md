@@ -8,6 +8,6 @@
 
 ## CustomPOS 0.7
 - Many screen and printing improvements
-- Automatic discounted price with new scenario #4
+- Automatic discount with new scenario #4
 - Customer's balance displayed more accurately
 
