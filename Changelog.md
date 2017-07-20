@@ -4,4 +4,10 @@
 - Activated TVA#3 handling
 - Remodeled stock input page
 - Remodeled customer balance
-- Item list in stock input module is now sorted
+- Stock input list is now sorted
+
+## CustomPOS 0.7
+- Many screen and printing improvements
+- Automatic discounted price with new scenario #4
+- Customer's balance displayed more accurately
+
