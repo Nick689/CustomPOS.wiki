@@ -9,5 +9,5 @@
 ## CustomPOS 0.7
 - Many screen and printing improvements
 - Automatic discount with new scenario #4
-- Customer's balance displayed more accurately
+- Installation updated for Debian+MariaDB
 
