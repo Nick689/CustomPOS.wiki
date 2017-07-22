@@ -1,6 +1,6 @@
 ## CustomPOS 0.6
 - Approximating issue fixed in Invoicing module
-- There is now 99 category switchable with numerical value
+- There is now 99 categories switchable with numerical value
 - Activated GST3 handling
 - Remodeled stock input page
 - Remodeled customer balance
