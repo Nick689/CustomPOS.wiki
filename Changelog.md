@@ -1,5 +1,5 @@
 ## CustomPOS 0.6
-- Approximating issue fixed in Invoicing module
+- Approximation issue fixed in POS module
 - There is now 99 categories switchable with numerical value
 - x3 different GST rates handling
 - Remodeled stock input page
