@@ -1,13 +1,13 @@
 ## CustomPOS 0.6
-- Approximation issue fixed in POS module
+- Rounding issue fixed in POS module
 - There is now 99 categories switchable with numerical value
-- x3 different GST rates handling
-- Remodeled stock input page
-- Remodeled customer balance
-- Stock input list is now sorted
+- 3 different GST rates handling
+- Remodelled arrival input page
+- Remodelled customer balance
 
 ## CustomPOS 0.7
 - Many screen and printing improvements
 - Automatic discount with new scenario #4
+- 2 mode rounding automatically selected between normal and administrative customers
 - Install guide updated for Debian9+MariaDB
 
