@@ -7,8 +7,3 @@ Any help is welcome
 
 
 ## Known bugs:
-***
-
-## You can leave a comment by editing this section:
-
-.
