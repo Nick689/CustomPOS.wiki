@@ -13,4 +13,4 @@
 - Install guide updated for Debian9+MariaDB
 - Added invoice and stock checker scripts
 - Rewrite of POS with GOSUB instead of function when possible
-- Rewrite of SQL stored procedures with much faster request
+- Rewrite of SQL stored procedures with much faster response
