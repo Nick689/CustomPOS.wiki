@@ -8,8 +8,8 @@
 ## CustomPOS 0.7
 - Many bugs and approximation has been fixed
 - Keyboard shortcuts allow mouse-less working
-- POS has been rewrited and allow now:
-  - more efficient multi-line copy-paste
+- POS interface has been rewrited and allow now:
+  - multi-line copy-paste
   - automatic discount with new scenario #4
   - precise and differentiated customer specific vs promotional discounting
   - 2 mode rounding automatically selected depending on customer
