@@ -13,6 +13,7 @@
   - automatic discount with new scenario #4
   - precise and differentiated customer specific vs promotional discounting
   - 2 mode rounding automatically selected depending on customer
+- You can now display previous or next invoice based on the list which invoked the current display.
 - Invoice and stock checker external scripts has been integrated in customPOS interface
 - SQL stored procedures has been rewrited and respond instantly now
 - Installation guide has been updated for Debian9+MariaDB
