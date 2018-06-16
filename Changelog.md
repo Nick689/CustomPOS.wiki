@@ -8,11 +8,11 @@
 ## CustomPOS 0.7
 - Many bugs and approximation has been fixed
 - Keyboard shortcuts allow mouse-less working
-- POS has been entirely rewrited and allow now:
-  - more efficient multi-line paste
+- POS has been rewrited and allow now:
+  - more efficient multi-line copy-paste
   - automatic discount with new scenario #4
-  - precise and differentiated customer specific and promotional discounting
+  - precise and differentiated customer specific vs promotional discounting
   - 2 mode rounding automatically selected depending on customer
 - Invoice and stock checker external scripts has been integrated in customPOS interface
-- SQL stored procedures has been rewrited and respond nearly instantly now
+- SQL stored procedures has been rewrited and respond instantly now
 - Installation guide has been updated for Debian9+MariaDB
