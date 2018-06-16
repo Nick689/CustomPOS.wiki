@@ -6,11 +6,13 @@
 - Remodeled customer balance
 
 ## CustomPOS 0.7
-- Many improvements on screen and printing has been made.
+- Many bugs and approximation has been fixed
 - Keyboard shortcuts allow mouse-less working
-- New scenario #4 allow automatic discount
-- Classic discounting and promotional discount are now differentiated
-- 2 mode rounding can now automatically be selected between normal and administrative customers
+- POS has been entirely rewrited and allow now:
+  - more efficient multi-line paste
+  - automatic discount with new scenario #4
+  - precise and differentiated customer specific and promotional discounting
+  - 2 mode rounding automatically selected depending on customer
 - Invoice and stock checker external scripts has been integrated in customPOS interface
 - SQL stored procedures has been rewrited and respond nearly instantly now
 - Installation guide has been updated for Debian9+MariaDB
