@@ -2,7 +2,7 @@
 
 Version 0.7 is uploaded
 
-Yes, it progress slowly
+Yes, the progress is slow
 
 Any help is welcome
 
