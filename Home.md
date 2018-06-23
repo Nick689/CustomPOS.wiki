@@ -11,3 +11,4 @@ Any help is welcome
 - Demo version
 
 ## Known bugs:
+- the first printed label after opening program is the first of the list
