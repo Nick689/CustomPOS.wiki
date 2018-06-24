@@ -2,8 +2,8 @@
 - Rounding issue fixed in POS module
 - There is now 99 categories switchable with numerical value
 - 3 different VAT rates handling
-- Remodeled arrival input page
-- Remodeled customer balance
+- Redesigned entry page
+- Redesigned customer balance
 
 ## CustomPOS 0.7
 - Many bugs and approximation has been fixed
