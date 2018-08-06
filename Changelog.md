@@ -13,6 +13,7 @@
   - automatic discount with new scenario #4
   - precise and differentiated customer specific vs promotional discounting
   - 2 mode rounding automatically selected depending on customer
+  - Multi-item combo
 - You can now display previous or next invoice based on the list which invoked the current display
 - SQL stored procedures has been rewrited and respond instantly now
 - Invoice and stock checker external scripts has been integrated in customPOS interface
