@@ -8,6 +8,7 @@
 ## CustomPOS 0.7
 - Many bugs and approximation has been fixed
 - Keyboard shortcuts allow mouse-less working
+- In addition to PDF format you can now export in PNG format requested on social networks
 - POS interface has been rewrited and allow now:
   - multi-line copy-paste
   - automatic discount with new scenario #4
