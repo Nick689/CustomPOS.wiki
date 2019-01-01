@@ -17,5 +17,5 @@
   - Multi-item combo insert
 - You can now display previous and next invoice from the list which invoked the current display
 - SQL stored procedures has been rewrited and respond now instantly
-- Invoice checker, stock checker and trimestrial result external scripts has been integrated in customPOS interface
+- Invoice checker, Stock checker and Turnover external scripts has been integrated in customPOS interface
 - Installation guide has been updated for Debian9+MariaDB
