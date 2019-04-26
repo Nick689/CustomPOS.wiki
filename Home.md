@@ -8,7 +8,7 @@ Any help is welcome
 
 
 ## Work in progress:
-- Demo version
+- 
 
 ## Known bugs:
 - The first printed label after opening program is the first of the list
