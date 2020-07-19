@@ -11,4 +11,4 @@ Any help is welcome
 - 
 
 ## Known bugs:
-- The first printed label after opening program is the first of the list
+- It do not work on Libreoffice6 provided with Debian10. If you need newer kernel for newer machine for example, you can still use Debian9 with updated kernel via backports, I tried several downgrade method of Libreoffice on Debian10 without success
