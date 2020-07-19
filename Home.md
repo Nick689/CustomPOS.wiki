@@ -11,4 +11,4 @@ Any help is welcome
 - 
 
 ## Known bugs:
-- It do not work on Libreoffice6 provided with Debian10. If you need newer kernel for newer machine for example, you can still use Debian9 with updated kernel via backports, I tried several downgrade method of Libreoffice on Debian10 without success
+- It do not works on Libreoffice6 provided with Debian10. If you need newer kernel for newer machine for example, you can still use Debian9 with updated kernel via backports, I tried several downgrade method of Libreoffice on Debian10 without success
