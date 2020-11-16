@@ -7,7 +7,7 @@
 
 ## CustomPOS 0.7
 - Many bugs and approximation has been fixed
-- An shared address book is now available
+- A shared address book is now available
 - Keyboard shortcuts allow mouse-less working
 - In addition to PDF format you can now export in PNG format useful on social networks
 - POS interface has been rewritten and allow now:
