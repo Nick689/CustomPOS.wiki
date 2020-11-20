@@ -21,6 +21,6 @@
 - Installation guide has been updated for Debian9+MariaDB
 
 ## CustomPOS 0.8
-- More any bugs fixed
+- More bugs fixed
 - A shared address book is now available
 - and a cash count module
