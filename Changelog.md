@@ -7,7 +7,6 @@
 
 ## CustomPOS 0.7
 - Many bugs and approximation has been fixed
-- A shared address book is now available
 - Keyboard shortcuts allow mouse-less working
 - In addition to PDF format you can now export in PNG format useful on social networks
 - POS interface has been rewritten and allow now:
@@ -20,3 +19,8 @@
 - SQL stored procedures has been rewritten and respond now nearly instantly
 - Invoice checker, Stock checker and Turnover external scripts has been integrated in customPOS interface
 - Installation guide has been updated for Debian9+MariaDB
+
+## CustomPOS 0.8
+- More any bugs fixed
+- A shared address book is now available
+- and a cash count module
