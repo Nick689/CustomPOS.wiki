@@ -23,4 +23,4 @@
 ## CustomPOS 0.8
 - More bugs fixed
 - A shared address book is now available
-- and a cash count module
+- Added cash count module
