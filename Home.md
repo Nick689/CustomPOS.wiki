@@ -1,6 +1,6 @@
 ## Welcome !
 
-Version 0.7 is uploaded
+Version 0.8 run on Debian 13, there's a few bug to correct before release
 
 Yes, the progress is slow
 
